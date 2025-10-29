@@ -1,0 +1,124 @@
+<style>
+        .logo{
+            height: 60px;
+            margin: 10px;
+        }
+        .Menubar{
+            display: flex;
+            justify-content: space-between;
+            background-color: black;
+            padding: 10px;
+        }
+        .Menubar img{
+            height: 60px;
+        }
+        .Menubar ul{
+            display: flex;
+        }
+        .Menubar ul li{
+            padding: 10px 20px;
+            list-style: none;
+        }
+        .Menubar ul li:hover{
+            background-color: rgb(135, 146, 143);
+            color: black;
+        }
+        .Menubar ul li a{
+            text-decoration: none;
+            color: white;
+        }
+
+        .About {
+            display: flex;
+            padding: 40px 20px;
+            background-color: beige;
+        }
+        .About-image {
+            width: 50%;
+        }
+        .About-content{
+            width: 50%;
+        }
+        .About-image img {
+            height: 250px;
+            width: 250px;
+            display: block;
+            margin: auto;
+            border-radius: 50%;
+        }
+        .btn-primary{
+            padding: 10px 30px;
+            background-color: black;
+            color: white;
+            border: 2px solid black;
+            border-radius: 10%;
+        }
+        .btn-primary:hover{
+            background-color: transparent;
+            color: black;
+        }
+        Section h1{
+            text-align: center;
+            text-decoration: underline;
+            font-size: 50px;
+        }
+        .services{
+            display: flex;
+            justify-content: space-between;
+        }
+        .Service{
+            width: 30%;
+            background-color: beige;
+            padding: 40px 30px;
+            border-radius: 10px;
+        }
+        .Service:hover{
+            background-color: rgb(175, 247, 220);
+        }
+        .Service img{
+            display: block;
+            margin: auto;
+            width: 80%;
+            height: 70%;
+            border-radius: 10px;
+        }
+        .custom{
+            color: red;
+            font-size: 40px;
+        }
+        .Contact{
+            display: flex;
+        }
+        .Contact-left{
+            width: 50%;
+        }
+        .Contact-right{
+            width: 50%;
+        }
+        .Contact-left p{
+            font-size: 40px;
+        }
+        .form-control{
+            width: 50%;
+            padding: 10px;
+            border: 2px solid black;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        footer{
+            background-color: black;
+            margin-top: 20px;
+            padding: 40px 20px;
+            color: white;
+        }
+        .footer-icon{
+            text-align: center;
+        }
+        .social-icon{
+            color: white;
+            font-size: 40px;
+        }
+        .social-icon:hover{
+            background-color: rgb(108, 121, 117);
+        }
+    <style/>
